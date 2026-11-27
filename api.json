@@ -1423,6 +1423,21 @@
       "url": "http://45.180.208.68:7789/",
       "sistemaQuality": true,
       "idEmpresa": 1
+    },
+    {
+      "codCli": "0265",
+      "ios": {
+        "version": "1.0.0",
+        "build": "1"
+      },
+      "android": {
+        "version": "1.0.0",
+        "build": "1"
+      },
+      "appName": "Campestre Yucca Clube",
+      "url": "http://179.48.139.172:7789/",
+      "sistemaQuality": false,
+      "idEmpresa": 1
     }
   ]
 }
