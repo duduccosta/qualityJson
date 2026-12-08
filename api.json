@@ -730,8 +730,8 @@
         "build": "1"
       },
       "appName": "Clube Albert Scharlé",
-      "url": "http://scharle.ddns.net:7789/",
-      "sistemaQuality": true,
+      "url": "http://132.148.74.234:7789/",
+      "sistemaQuality": false,
       "idEmpresa": 1
     },
     {
